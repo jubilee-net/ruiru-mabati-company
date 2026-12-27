@@ -1,0 +1,32 @@
+{
+  "name": "Rubber Washers (Grey)",
+  "slug": "rubber-washers-grey",
+  "sku": "",
+  "category": "roofing-accessories",
+  "subcategory": "Rubber Washers",
+  "brand": "",
+  "description": "Grey rubber washers for a neat, watertight finish. Available in stock.",
+  "price": null,
+  "previousPrice": null,
+  "priceUnit": "",
+  "currency": "KES",
+  "mainImage": "/images/products/acc-rubber-grey.jpg",
+  "images": [
+    "/images/products/acc-rubber-grey.jpg"
+  ],
+  "imageAlt": "Rubber Washers (Grey)",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Colour",
+      "value": "Grey"
+    }
+  ],
+  "seoTitle": "Rubber Washers (Grey) | Ruiru Mabati Factory",
+  "seoDescription": "Rubber Washers (Grey) from Ruiru Mabati Factory, Kenya. Grey rubber washers for a neat, watertight finish. Available in stock.",
+  "demo": false,
+  "order": 14
+}

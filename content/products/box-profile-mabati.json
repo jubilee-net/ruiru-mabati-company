@@ -1,0 +1,65 @@
+{
+  "name": "Box Profile Mabati",
+  "slug": "box-profile-mabati",
+  "sku": "",
+  "category": "mabati-sheets",
+  "subcategory": "Box Profile",
+  "brand": "",
+  "description": "Modern design, strong and stylish for residential or commercial use.",
+  "price": 460,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/box-blue.jpg",
+  "images": [
+    "/images/products/box-blue.jpg",
+    "/images/products/box-red.jpg",
+    "/images/products/box-green.jpg",
+    "/images/products/box-brown.jpg",
+    "/images/products/box-black.jpg",
+    "/images/products/box-red-textured.jpg",
+    "/images/products/colour-teal.jpg",
+    "/images/products/colour-dark-red.jpg",
+    "/images/products/colour-black.jpg",
+    "/images/products/colour-brown.jpg"
+  ],
+  "imageAlt": "Box Profile Mabati",
+  "availability": "available",
+  "hidden": false,
+  "featured": true,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Box Profile"
+    },
+    {
+      "label": "Gauges",
+      "value": "28, 30"
+    },
+    {
+      "label": "Colours",
+      "value": "Blue, red, green, brown, black, teal and more"
+    },
+    {
+      "label": "Use",
+      "value": "Residential and commercial roofing"
+    }
+  ],
+  "seoTitle": "Box Profile Mabati | Ruiru Mabati Factory",
+  "seoDescription": "Box Profile Mabati from Ruiru Mabati Factory, Kenya. Modern design, strong and stylish for residential or commercial use.",
+  "demo": false,
+  "order": 1,
+  "variants": [
+    {
+      "label": "Gauge 28",
+      "short": "28G",
+      "price": 530
+    },
+    {
+      "label": "Gauge 30",
+      "short": "30G",
+      "price": 460
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Special Rubber Washer",
+  "slug": "special-rubber-washer",
+  "sku": "",
+  "category": "roofing-accessories",
+  "subcategory": "Rubber Washers",
+  "brand": "",
+  "description": "Special rubber washer roofing nails. Many colours available — ask us to match your roof.",
+  "price": null,
+  "previousPrice": null,
+  "priceUnit": "",
+  "currency": "KES",
+  "mainImage": "/images/products/acc-rubber-special.jpg",
+  "images": [
+    "/images/products/acc-rubber-special.jpg"
+  ],
+  "imageAlt": "Special Rubber Washer",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Colours",
+      "value": "Many colours available"
+    }
+  ],
+  "seoTitle": "Special Rubber Washer | Ruiru Mabati Factory",
+  "seoDescription": "Special Rubber Washer from Ruiru Mabati Factory, Kenya. Special rubber washer roofing nails. Many colours available — ask us to match your roof.",
+  "demo": false,
+  "order": 15
+}

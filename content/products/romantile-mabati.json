@@ -1,0 +1,52 @@
+{
+  "name": "Romantile Mabati",
+  "slug": "romantile-mabati",
+  "sku": "",
+  "category": "tile-profile",
+  "subcategory": "Roman Tile",
+  "brand": "",
+  "description": "Prestigious premium roofing with Roman clay tile appearance.",
+  "price": 550,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/romantile-red.jpg",
+  "images": [
+    "/images/products/romantile-red.jpg"
+  ],
+  "imageAlt": "Romantile Mabati",
+  "availability": "available",
+  "hidden": false,
+  "featured": true,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Roman Tile"
+    },
+    {
+      "label": "Gauges",
+      "value": "28, 30"
+    },
+    {
+      "label": "Look",
+      "value": "Roman clay tile"
+    }
+  ],
+  "seoTitle": "Romantile Mabati | Ruiru Mabati Factory",
+  "seoDescription": "Romantile Mabati from Ruiru Mabati Factory, Kenya. Prestigious premium roofing with Roman clay tile appearance.",
+  "demo": false,
+  "order": 5,
+  "variants": [
+    {
+      "label": "Gauge 28",
+      "short": "28G",
+      "price": 620
+    },
+    {
+      "label": "Gauge 30",
+      "short": "30G",
+      "price": 550
+    }
+  ]
+}

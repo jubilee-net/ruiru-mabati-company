@@ -1,0 +1,61 @@
+{
+  "name": "Ruiru Aluzinc Mabati",
+  "slug": "aluzinc-mabati",
+  "sku": "",
+  "category": "mabati-sheets",
+  "subcategory": "Aluzinc",
+  "brand": "",
+  "description": "Premium aluminum-zinc coated roofing sheets for superior durability.",
+  "price": 260,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/galv-1.jpg",
+  "images": [
+    "/images/products/galv-1.jpg",
+    "/images/products/galv-2.jpg",
+    "/images/products/galv-3.jpg",
+    "/images/products/galv-4.jpg",
+    "/images/products/galv-5.jpg"
+  ],
+  "imageAlt": "Ruiru Aluzinc Mabati",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Corrugated"
+    },
+    {
+      "label": "Coating",
+      "value": "Aluminum-zinc (Aluzinc)"
+    },
+    {
+      "label": "Gauges",
+      "value": "28, 30, 32"
+    }
+  ],
+  "seoTitle": "Ruiru Aluzinc Mabati | Ruiru Mabati Factory",
+  "seoDescription": "Ruiru Aluzinc Mabati from Ruiru Mabati Factory, Kenya. Premium aluminum-zinc coated roofing sheets for superior durability.",
+  "demo": false,
+  "order": 4,
+  "variants": [
+    {
+      "label": "Gauge 28",
+      "short": "28G",
+      "price": 390
+    },
+    {
+      "label": "Gauge 30",
+      "short": "30G",
+      "price": 310
+    },
+    {
+      "label": "Gauge 32",
+      "short": "32G",
+      "price": 260
+    }
+  ]
+}

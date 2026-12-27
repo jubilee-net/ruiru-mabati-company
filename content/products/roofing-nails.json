@@ -1,0 +1,32 @@
+{
+  "name": "Roofing Nails",
+  "slug": "roofing-nails",
+  "sku": "",
+  "category": "roofing-accessories",
+  "subcategory": "Roofing Nails",
+  "brand": "",
+  "description": "High-quality galvanized roofing nails for securing mabati sheets. Available in stock.",
+  "price": 250,
+  "previousPrice": null,
+  "priceUnit": "per kg",
+  "currency": "KES",
+  "mainImage": "/images/products/acc-roofing-nails.jpg",
+  "images": [
+    "/images/products/acc-roofing-nails.jpg"
+  ],
+  "imageAlt": "Roofing Nails",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Type",
+      "value": "Galvanized roofing nail"
+    }
+  ],
+  "seoTitle": "Roofing Nails | Ruiru Mabati Factory",
+  "seoDescription": "Roofing Nails from Ruiru Mabati Factory, Kenya. High-quality galvanized roofing nails for securing mabati sheets. Available in stock.",
+  "demo": false,
+  "order": 12
+}

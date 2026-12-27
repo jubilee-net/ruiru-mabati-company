@@ -1,0 +1,36 @@
+{
+  "name": "Box Profile Matt",
+  "slug": "box-profile-matt",
+  "sku": "",
+  "category": "mabati-sheets",
+  "subcategory": "Box Profile",
+  "brand": "",
+  "description": "Matt-finish box profile mabati, strong and clean-looking.",
+  "price": 350,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/box-matt-grey.jpg",
+  "images": [
+    "/images/products/box-matt-grey.jpg"
+  ],
+  "imageAlt": "Box Profile Matt",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Box Profile"
+    },
+    {
+      "label": "Finish",
+      "value": "Matt"
+    }
+  ],
+  "seoTitle": "Box Profile Matt | Ruiru Mabati Factory",
+  "seoDescription": "Box Profile Matt from Ruiru Mabati Factory, Kenya. Matt-finish box profile mabati, strong and clean-looking.",
+  "demo": false,
+  "order": 10
+}

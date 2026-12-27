@@ -1,0 +1,48 @@
+{
+  "name": "Ruiru Tile Mabati",
+  "slug": "ruiru-tile-mabati",
+  "sku": "",
+  "category": "tile-profile",
+  "subcategory": "Tile Profile",
+  "brand": "",
+  "description": "A tiled look with the strength of steel. Great for high-end homes.",
+  "price": 690,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/ruiru-tile-black.jpg",
+  "images": [
+    "/images/products/ruiru-tile-black.jpg",
+    "/images/products/tile-dark-floor.jpg"
+  ],
+  "imageAlt": "Ruiru Tile Mabati",
+  "availability": "available",
+  "hidden": false,
+  "featured": true,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Tile Profile"
+    },
+    {
+      "label": "Gauge",
+      "value": "28"
+    },
+    {
+      "label": "Look",
+      "value": "Tiled finish"
+    }
+  ],
+  "seoTitle": "Ruiru Tile Mabati | Ruiru Mabati Factory",
+  "seoDescription": "Ruiru Tile Mabati from Ruiru Mabati Factory, Kenya. A tiled look with the strength of steel. Great for high-end homes.",
+  "demo": false,
+  "order": 2,
+  "variants": [
+    {
+      "label": "Gauge 28",
+      "short": "28G",
+      "price": 690
+    }
+  ]
+}

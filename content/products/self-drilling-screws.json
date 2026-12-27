@@ -1,0 +1,32 @@
+{
+  "name": "Self-Drilling Screws",
+  "slug": "self-drilling-screws",
+  "sku": "",
+  "category": "roofing-accessories",
+  "subcategory": "Screws",
+  "brand": "",
+  "description": "Self-drilling roofing screws with washers. Available in stock in four sizes: 5.5x25mm (1\"), 5.5x38mm (1.5\"), 5.5x50mm (2\") and 5.5x63mm (2.5\").",
+  "price": 160,
+  "previousPrice": null,
+  "priceUnit": "per kg",
+  "currency": "KES",
+  "mainImage": "/images/products/acc-screws.jpg",
+  "images": [
+    "/images/products/acc-screws.jpg"
+  ],
+  "imageAlt": "Self-Drilling Screws",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Sizes",
+      "value": "5.5x25mm (1\"), 5.5x38mm (1.5\"), 5.5x50mm (2\"), 5.5x63mm (2.5\")"
+    }
+  ],
+  "seoTitle": "Self-Drilling Screws | Ruiru Mabati Factory",
+  "seoDescription": "Self-Drilling Screws from Ruiru Mabati Factory, Kenya. Self-drilling roofing screws with washers. Available in stock in four sizes: 5.5x25mm (1\"), 5.5x38mm",
+  "demo": false,
+  "order": 16
+}

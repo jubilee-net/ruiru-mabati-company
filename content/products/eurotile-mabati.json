@@ -1,0 +1,53 @@
+{
+  "name": "Eurotile Mabati",
+  "slug": "eurotile-mabati",
+  "sku": "",
+  "category": "tile-profile",
+  "subcategory": "Euro Tile",
+  "brand": "",
+  "description": "Euro tile roofing sheets with a classic tiled profile for a smart, durable roof.",
+  "price": 520,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/euro-tile.jpg",
+  "images": [
+    "/images/products/euro-tile.jpg"
+  ],
+  "imageAlt": "Eurotile Mabati",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Euro Tile"
+    },
+    {
+      "label": "Gauges",
+      "value": "28, 30, 32"
+    }
+  ],
+  "seoTitle": "Eurotile Mabati | Ruiru Mabati Factory",
+  "seoDescription": "Eurotile Mabati from Ruiru Mabati Factory, Kenya. Euro tile roofing sheets with a classic tiled profile for a smart, durable roof.",
+  "demo": false,
+  "order": 6,
+  "variants": [
+    {
+      "label": "Gauge 28",
+      "short": "28G",
+      "price": 650
+    },
+    {
+      "label": "Gauge 30",
+      "short": "30G",
+      "price": 600
+    },
+    {
+      "label": "Gauge 32",
+      "short": "32G",
+      "price": 520
+    }
+  ]
+}

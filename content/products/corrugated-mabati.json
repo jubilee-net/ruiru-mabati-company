@@ -1,0 +1,56 @@
+{
+  "name": "Corrugated Mabati",
+  "slug": "corrugated-mabati",
+  "sku": "",
+  "category": "mabati-sheets",
+  "subcategory": "Corrugated",
+  "brand": "",
+  "description": "Traditional, affordable, and ideal for rural or utility projects.",
+  "price": 400,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/corr-blue-stack.jpg",
+  "images": [
+    "/images/products/corr-blue-stack.jpg",
+    "/images/products/corr-red-stack.jpg",
+    "/images/products/corr-red.jpg",
+    "/images/products/corr-black.jpg",
+    "/images/products/corr-blue-sheet.jpg"
+  ],
+  "imageAlt": "Corrugated Mabati",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Corrugated"
+    },
+    {
+      "label": "Gauges",
+      "value": "28, 30"
+    },
+    {
+      "label": "Colours",
+      "value": "Blue, red, black and more"
+    }
+  ],
+  "seoTitle": "Corrugated Mabati | Ruiru Mabati Factory",
+  "seoDescription": "Corrugated Mabati from Ruiru Mabati Factory, Kenya. Traditional, affordable, and ideal for rural or utility projects.",
+  "demo": false,
+  "order": 3,
+  "variants": [
+    {
+      "label": "Gauge 28",
+      "short": "28G",
+      "price": 470
+    },
+    {
+      "label": "Gauge 30",
+      "short": "30G",
+      "price": 400
+    }
+  ]
+}

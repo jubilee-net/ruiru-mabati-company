@@ -1,0 +1,53 @@
+{
+  "name": "Versatile Mabati",
+  "slug": "versatile-mabati",
+  "sku": "",
+  "category": "tile-profile",
+  "subcategory": "Versatile",
+  "brand": "",
+  "description": "Versatile tile-profile mabati for homes, extensions and commercial roofs.",
+  "price": 500,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/versatile.jpg",
+  "images": [
+    "/images/products/versatile.jpg"
+  ],
+  "imageAlt": "Versatile Mabati",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Versatile tile"
+    },
+    {
+      "label": "Gauges",
+      "value": "28, 30, 32"
+    }
+  ],
+  "seoTitle": "Versatile Mabati | Ruiru Mabati Factory",
+  "seoDescription": "Versatile Mabati from Ruiru Mabati Factory, Kenya. Versatile tile-profile mabati for homes, extensions and commercial roofs.",
+  "demo": false,
+  "order": 7,
+  "variants": [
+    {
+      "label": "Gauge 28",
+      "short": "28G",
+      "price": 600
+    },
+    {
+      "label": "Gauge 30",
+      "short": "30G",
+      "price": 550
+    },
+    {
+      "label": "Gauge 32",
+      "short": "32G",
+      "price": 500
+    }
+  ]
+}

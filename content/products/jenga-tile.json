@@ -1,0 +1,37 @@
+{
+  "name": "Jenga Tile",
+  "slug": "jenga-tile",
+  "sku": "",
+  "category": "tile-profile",
+  "subcategory": "Jenga Tile",
+  "brand": "",
+  "description": "Stepped tile-look roofing sheets with a strong, attractive finish.",
+  "price": 450,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/jenga-tile-red.jpg",
+  "images": [
+    "/images/products/jenga-tile-red.jpg",
+    "/images/products/jenga-tile-grey.jpg"
+  ],
+  "imageAlt": "Jenga Tile",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Jenga Tile"
+    },
+    {
+      "label": "Colours",
+      "value": "Red, grey"
+    }
+  ],
+  "seoTitle": "Jenga Tile | Ruiru Mabati Factory",
+  "seoDescription": "Jenga Tile from Ruiru Mabati Factory, Kenya. Stepped tile-look roofing sheets with a strong, attractive finish.",
+  "demo": false,
+  "order": 8
+}

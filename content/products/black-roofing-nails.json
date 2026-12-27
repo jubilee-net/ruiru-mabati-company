@@ -1,0 +1,32 @@
+{
+  "name": "Black Roofing Nails",
+  "slug": "black-roofing-nails",
+  "sku": "",
+  "category": "roofing-accessories",
+  "subcategory": "Roofing Nails",
+  "brand": "",
+  "description": "Strong black roofing nails for secure fixing. Ask us for sizes and quantities.",
+  "price": null,
+  "previousPrice": null,
+  "priceUnit": "",
+  "currency": "KES",
+  "mainImage": "/images/products/acc-black-nails.jpg",
+  "images": [
+    "/images/products/acc-black-nails.jpg"
+  ],
+  "imageAlt": "Black Roofing Nails",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Colour",
+      "value": "Black"
+    }
+  ],
+  "seoTitle": "Black Roofing Nails | Ruiru Mabati Factory",
+  "seoDescription": "Black Roofing Nails from Ruiru Mabati Factory, Kenya. Strong black roofing nails for secure fixing. Ask us for sizes and quantities.",
+  "demo": false,
+  "order": 17
+}

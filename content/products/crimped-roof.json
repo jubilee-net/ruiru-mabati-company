@@ -1,0 +1,32 @@
+{
+  "name": "Crimped Roof",
+  "slug": "crimped-roof",
+  "sku": "",
+  "category": "mabati-sheets",
+  "subcategory": "Crimped Roof",
+  "brand": "",
+  "description": "Curved crimped roofing sheets for arched and curved roof designs.",
+  "price": 700,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/crimped-roof.jpg",
+  "images": [
+    "/images/products/crimped-roof.jpg"
+  ],
+  "imageAlt": "Crimped Roof",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Crimped (curved) roof"
+    }
+  ],
+  "seoTitle": "Crimped Roof | Ruiru Mabati Factory",
+  "seoDescription": "Crimped Roof from Ruiru Mabati Factory, Kenya. Curved crimped roofing sheets for arched and curved roof designs.",
+  "demo": false,
+  "order": 11
+}

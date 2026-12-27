@@ -1,0 +1,32 @@
+{
+  "name": "Rubber Washers (Brick Red)",
+  "slug": "rubber-washers-brick-red",
+  "sku": "",
+  "category": "roofing-accessories",
+  "subcategory": "Rubber Washers",
+  "brand": "",
+  "description": "Brick red rubber washers that seal and protect every roofing nail or screw hole. Available in stock.",
+  "price": null,
+  "previousPrice": null,
+  "priceUnit": "",
+  "currency": "KES",
+  "mainImage": "/images/products/acc-rubber-red.jpg",
+  "images": [
+    "/images/products/acc-rubber-red.jpg"
+  ],
+  "imageAlt": "Rubber Washers (Brick Red)",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Colour",
+      "value": "Brick red"
+    }
+  ],
+  "seoTitle": "Rubber Washers (Brick Red) | Ruiru Mabati Factory",
+  "seoDescription": "Rubber Washers (Brick Red) from Ruiru Mabati Factory, Kenya. Brick red rubber washers that seal and protect every roofing nail or screw hole. Available in ",
+  "demo": false,
+  "order": 13
+}

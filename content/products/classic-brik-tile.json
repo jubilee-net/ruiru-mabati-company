@@ -1,0 +1,32 @@
+{
+  "name": "Classic Brik Tile",
+  "slug": "classic-brik-tile",
+  "sku": "",
+  "category": "tile-profile",
+  "subcategory": "Classic Brik Tile",
+  "brand": "",
+  "description": "Classic brick-style tile roofing sheets for a refined look.",
+  "price": 450,
+  "previousPrice": null,
+  "priceUnit": "per metre",
+  "currency": "KES",
+  "mainImage": "/images/products/classic-brik-tile.jpg",
+  "images": [
+    "/images/products/classic-brik-tile.jpg"
+  ],
+  "imageAlt": "Classic Brik Tile",
+  "availability": "available",
+  "hidden": false,
+  "featured": false,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Profile",
+      "value": "Classic Brik Tile"
+    }
+  ],
+  "seoTitle": "Classic Brik Tile | Ruiru Mabati Factory",
+  "seoDescription": "Classic Brik Tile from Ruiru Mabati Factory, Kenya. Classic brick-style tile roofing sheets for a refined look.",
+  "demo": false,
+  "order": 9
+}
